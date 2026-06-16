@@ -1,0 +1,568 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Book Appointment | Paradise Salon &amp; Spa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&amp;family=Manrope:wght@400;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@100..900&amp;family=Playfair+Display:wght@100..900&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#cacac8",
+                        "surface-variant": "#e3e2e2",
+                        "on-primary-container": "#005f5f",
+                        "inverse-primary": "#7ad5d5",
+                        "primary-fixed": "#97f2f2",
+                        "on-primary-fixed": "#002020",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#e4e2e1",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#5e5e5d",
+                        "on-tertiary-container": "#545554",
+                        "inverse-surface": "#2f3031",
+                        "outline": "#6e7979",
+                        "secondary": "#5f5e5e",
+                        "on-tertiary": "#ffffff",
+                        "on-background": "#1b1c1c",
+                        "tertiary-fixed": "#e3e2e0",
+                        "surface-container-highest": "#e3e2e2",
+                        "on-secondary-fixed-variant": "#474747",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "background": "#faf9f9",
+                        "secondary-container": "#e4e2e1",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "error": "#ba1a1a",
+                        "primary": "#006a6a",
+                        "surface-tint": "#006a6a",
+                        "surface-dim": "#dbdad9",
+                        "on-tertiary-fixed": "#1a1c1b",
+                        "on-surface-variant": "#3e4949",
+                        "inverse-on-surface": "#f2f0f0",
+                        "primary-container": "#7ed9d9",
+                        "on-tertiary-fixed-variant": "#464746",
+                        "tertiary-fixed-dim": "#c7c6c5",
+                        "surface-container-high": "#e9e8e8",
+                        "on-primary-fixed-variant": "#004f50",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#faf9f9",
+                        "on-secondary-container": "#656464",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#bdc9c8",
+                        "surface-container-low": "#f4f3f3",
+                        "surface-container": "#efeded",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#faf9f9",
+                        "primary-fixed-dim": "#7ad5d5",
+                        "on-surface": "#1b1c1c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-gap": "8rem",
+                        "gutter": "2rem",
+                        "stack-sm": "0.5rem",
+                        "stack-md": "1.5rem",
+                        "container-max": "1280px",
+                        "margin-x": "1.5rem",
+                        "stack-lg": "3rem"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "body-md": ["Manrope"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "button": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "label-caps": ["Manrope"],
+                        "headline-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "button": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.7", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .step-transition { transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .input-focus-effect:focus { border-bottom-color: #006a6a; outline: none; }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="sticky top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30">
+<div class="flex justify-between items-center px-gutter py-3.5 max-w-container-max mx-auto">
+<!-- Brand Logo & Page Switcher -->
+<div class="flex items-center gap-3">
+    <!-- Hamburger Page Switcher -->
+    <div class="relative inline-block text-left">
+        <button id="page-switcher-btn" class="flex items-center justify-center p-2 text-primary hover:text-on-primary-container rounded-md hover:bg-surface-container transition-colors focus:outline-none" aria-haspopup="true" aria-expanded="false">
+            <span class="material-symbols-outlined text-[28px] leading-none font-bold">menu</span>
+        </button>
+        <div id="page-switcher-dropdown" class="hidden absolute left-0 mt-3 w-56 rounded-xl bg-white text-on-background shadow-xl border border-outline-variant/30 focus:outline-none z-[100] transition-all py-2">
+            <a href="index.html" class="flex items-center gap-3 px-5 py-3.5 text-sm hover:bg-surface-container transition-colors text-on-background font-body-md" role="menuitem">
+                <span class="material-symbols-outlined text-[20px] text-primary">home</span>
+                <span class="font-medium text-sm">Home</span>
+            </a>
+            <a href="services.html" class="flex items-center gap-3 px-5 py-3.5 text-sm hover:bg-surface-container transition-colors text-on-background font-body-md" role="menuitem">
+                <span class="material-symbols-outlined text-[20px] text-primary">spa</span>
+                <span class="font-medium text-sm">Services</span>
+            </a>
+            <a href="gallery.html" class="flex items-center gap-3 px-5 py-3.5 text-sm hover:bg-surface-container transition-colors text-on-background font-body-md" role="menuitem">
+                <span class="material-symbols-outlined text-[20px] text-primary">photo_library</span>
+                <span class="font-medium text-sm">Gallery</span>
+            </a>
+            <a href="book_appointment.html" class="flex items-center gap-3 px-5 py-3.5 text-sm hover:bg-surface-container transition-colors text-on-background font-body-md" role="menuitem">
+                <span class="material-symbols-outlined text-[20px] text-primary">event</span>
+                <span class="font-medium text-sm">Book Appointment</span>
+            </a>
+        </div>
+    </div>
+    <!-- Brand Logo -->
+    <a href="index.html" class="font-headline-md text-2xl font-bold tracking-tighter text-primary block">Paradise Salon &amp; Spa</a>
+</div>
+<!-- Navigation Links -->
+<div class="hidden md:flex gap-stack-lg">
+<a class="font-button text-button uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="index.html">Home</a>
+<a class="font-button text-button uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="services.html">Services</a>
+<a class="font-button text-button uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="gallery.html">Gallery</a>
+<a class="font-button text-button uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="index.html#about">About</a>
+</div>
+<a href="book_appointment.html" class="font-button text-button uppercase tracking-widest text-white bg-primary cursor-pointer transition-all border border-primary px-6 py-3 hidden md:block text-center">BOOK APPOINTMENT</a>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="min-h-screen pt-6 pb-section-gap">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left Branding/Context (Asymmetric Column) -->
+<div class="lg:col-span-5 lg:sticky lg:top-40">
+<span class="font-label-caps text-label-caps text-primary uppercase mb-stack-sm block">Paradise Salon &amp; Spa</span>
+<h1 class="font-headline-lg text-headline-lg mb-stack-md">Begin Your<br>Healing Journey.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg max-w-md">
+                    Select your preferred treatment, specialist, and time. Each wellness session at Paradise is a curated experience designed to restore balance to mind, body, and spirit.
+                </p>
+<div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden shadow-sm hidden lg:block">
+<img alt="Serene spa atmosphere" class="w-full h-full object-cover opacity-90 transition-transform duration-700 hover:scale-105" src="assets/img_24fb46b292ed.jpg">
+<div class="absolute inset-0 bg-gradient-to-t from-background/40 to-transparent"></div>
+</div>
+</div>
+<!-- Right Booking Interface (Step-by-Step Form) -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-8 md:p-12 border border-outline-variant/20 shadow-sm">
+<!-- Progress Header -->
+<div class="flex items-center justify-between mb-12 border-b border-outline-variant/30 pb-8">
+<div class="flex flex-col items-center gap-2 text-primary" id="step-indicator-1">
+<span class="font-label-caps text-[10px] tracking-widest uppercase">Step 01</span>
+<span class="font-button text-button">SERVICE</span>
+</div>
+<div class="h-[1px] flex-1 bg-outline-variant/30 mx-4"></div>
+<div class="flex flex-col items-center gap-2 text-outline-variant" id="step-indicator-2">
+<span class="font-label-caps text-[10px] tracking-widest uppercase">Step 02</span>
+<span class="font-button text-button">SPECIALIST</span>
+</div>
+<div class="h-[1px] flex-1 bg-outline-variant/30 mx-4"></div>
+<div class="flex flex-col items-center gap-2 text-outline-variant" id="step-indicator-3">
+<span class="font-label-caps text-[10px] tracking-widest uppercase">Step 03</span>
+<span class="font-button text-button">SCHEDULE</span>
+</div>
+</div>
+<form class="space-y-12" id="booking-form">
+<!-- Step 1: Select Service -->
+<section class="step-transition" id="step-1">
+<h3 class="font-headline-md text-headline-md mb-8">Select Your Ritual</h3>
+<div class="grid grid-cols-1 gap-4">
+<label class="group relative flex items-center justify-between p-6 border border-outline-variant/40 cursor-pointer hover:border-primary transition-all bg-surface-container-low/30 active:scale-[0.98]">
+<input checked="" class="hidden peer" name="service" type="radio" value="therapeutic_massage">
+<div class="flex flex-col">
+<span class="font-button text-lg text-on-surface">Therapeutic Massage</span>
+<span class="text-sm text-on-surface-variant">Professional deep tissue and muscle stiffness relief • 90 mins</span>
+</div>
+<span class="font-label-caps text-primary">₹1800</span>
+<div class="absolute inset-0 border-2 border-primary opacity-0 peer-checked:opacity-100 transition-opacity"></div>
+</label>
+<label class="group relative flex items-center justify-between p-6 border border-outline-variant/40 cursor-pointer hover:border-primary transition-all bg-surface-container-low/30 active:scale-[0.98]">
+<input class="hidden peer" name="service" type="radio" value="stress_relief_therapy">
+<div class="flex flex-col">
+<span class="font-button text-lg text-on-surface">Stress Relief Therapy</span>
+<span class="text-sm text-on-surface-variant">Aromatherapy and soothing scalp massage for anxiety • 60 mins</span>
+</div>
+<span class="font-label-caps text-primary">₹1450</span>
+<div class="absolute inset-0 border-2 border-primary opacity-0 peer-checked:opacity-100 transition-opacity"></div>
+</label>
+<label class="group relative flex items-center justify-between p-6 border border-outline-variant/40 cursor-pointer hover:border-primary transition-all bg-surface-container-low/30 active:scale-[0.98]">
+<input class="hidden peer" name="service" type="radio" value="pain_relief_therapy">
+<div class="flex flex-col">
+<span class="font-button text-lg text-on-surface">Pain Relief Therapy</span>
+<span class="text-sm text-on-surface-variant">Targeted joint pain reduction and travel fatigue recovery • 75 mins</span>
+</div>
+<span class="font-label-caps text-primary">₹1650</span>
+<div class="absolute inset-0 border-2 border-primary opacity-0 peer-checked:opacity-100 transition-opacity"></div>
+</label>
+</div>
+</section>
+<!-- Step 2: Specialist -->
+<section class="hidden step-transition" id="step-2">
+<h3 class="font-headline-md text-headline-md mb-8">Choose Your Specialist</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<label class="group relative flex flex-col items-center p-8 border border-outline-variant/40 cursor-pointer hover:border-primary transition-all bg-surface-container-low/30 peer">
+<input checked="" class="hidden peer" name="specialist" type="radio" value="dr_ananya">
+<div class="w-24 h-24 rounded-full bg-tertiary-fixed mb-4 overflow-hidden">
+<img class="w-full h-full object-cover" alt="Dr. Ananya Iyer portrait" src="assets/img_440691c0c203.jpg">
+</div>
+<span class="font-button text-on-surface">Dr. Ananya Iyer</span>
+<span class="text-xs text-on-surface-variant uppercase tracking-widest mt-1">Lead Practitioner</span>
+<div class="absolute inset-0 border-2 border-primary opacity-0 peer-checked:opacity-100 transition-opacity"></div>
+</label>
+<label class="group relative flex flex-col items-center p-8 border border-outline-variant/40 cursor-pointer hover:border-primary transition-all bg-surface-container-low/30 peer">
+<input class="hidden peer" name="specialist" type="radio" value="sanjay_k">
+<div class="w-24 h-24 rounded-full bg-tertiary-fixed mb-4 overflow-hidden">
+<img class="w-full h-full object-cover" alt="Sanjay Kapoor portrait" src="assets/img_a23fb6116182.jpg">
+</div>
+<span class="font-button text-on-surface">Sanjay Kapoor</span>
+<span class="text-xs text-on-surface-variant uppercase tracking-widest mt-1">Therapy Expert</span>
+<div class="absolute inset-0 border-2 border-primary opacity-0 peer-checked:opacity-100 transition-opacity"></div>
+</label>
+</div>
+</section>
+<!-- Step 3: Date & Time -->
+<section class="hidden step-transition" id="step-3">
+<h3 class="font-headline-md text-headline-md mb-8">Schedule Your Ritual</h3>
+<div class="space-y-8">
+<div class="relative group">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant block mb-2">Preferred Date</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/60 py-3 font-body-md input-focus-effect transition-all focus:ring-0" type="date" id="booking-date" required>
+</div>
+<div>
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant block mb-4">Available Times</label>
+<input type="hidden" name="time" id="booking-time-input" required>
+<div class="grid grid-cols-3 gap-3" id="time-slots-container">
+<button class="py-3 border border-outline-variant/40 hover:bg-primary-container/20 hover:border-primary transition-all text-sm time-slot-btn" type="button" data-time="09:00 AM">09:00 AM</button>
+<button class="py-3 border border-outline-variant/40 hover:bg-primary-container/20 hover:border-primary transition-all text-sm time-slot-btn" type="button" data-time="11:30 AM">11:30 AM</button>
+<button class="py-3 border border-outline-variant/40 hover:bg-primary-container/20 hover:border-primary transition-all text-sm time-slot-btn" type="button" data-time="02:00 PM">02:00 PM</button>
+<button class="py-3 border border-outline-variant/40 hover:bg-primary-container/20 hover:border-primary transition-all text-sm time-slot-btn" type="button" data-time="04:30 PM">04:30 PM</button>
+<button class="py-3 border border-outline-variant/40 hover:bg-primary-container/20 hover:border-primary transition-all text-sm time-slot-btn" type="button" data-time="06:00 PM">06:00 PM</button>
+<button class="py-3 border border-outline-variant/40 bg-surface-variant/20 text-on-surface-variant/40 cursor-not-allowed text-sm" type="button" disabled>Booked</button>
+</div>
+</div>
+
+<div class="pt-6 border-t border-outline-variant/30 space-y-6">
+<h4 class="font-label-caps text-xs text-primary uppercase tracking-widest">Contact Information</h4>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="relative group">
+<label class="font-label-caps text-[10px] tracking-widest uppercase text-on-surface-variant block mb-1">Full Name</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/60 py-2 font-body-md input-focus-effect transition-all focus:ring-0" type="text" id="contact-name" placeholder="Your Name" required>
+</div>
+<div class="relative group">
+<label class="font-label-caps text-[10px] tracking-widest uppercase text-on-surface-variant block mb-1">Email Address</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/60 py-2 font-body-md input-focus-effect transition-all focus:ring-0" type="email" id="contact-email" placeholder="name@domain.com" required>
+</div>
+</div>
+<div class="relative group">
+<label class="font-label-caps text-[10px] tracking-widest uppercase text-on-surface-variant block mb-1">Phone Number</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/60 py-2 font-body-md input-focus-effect transition-all focus:ring-0" type="tel" id="contact-phone" placeholder="+91 XXXXX XXXXX" required>
+</div>
+</div>
+
+<!-- Validation Error Notice -->
+<div class="text-error text-xs font-semibold hidden" id="validation-error">Please complete all fields and choose a time slot.</div>
+
+<!-- Summary Card -->
+<div class="mt-8 p-6 bg-surface-container-low border border-outline-variant/30 rounded-lg" id="booking-summary-card">
+<h4 class="font-label-caps text-xs text-primary uppercase tracking-widest mb-3">Your Selection Summary</h4>
+<div class="space-y-2 text-sm">
+<p><span class="font-bold text-on-surface-variant">Treatment:</span> <span id="summary-service" class="font-semibold text-on-surface">-</span></p>
+<p><span class="font-bold text-on-surface-variant">Therapist:</span> <span id="summary-therapist" class="font-semibold text-on-surface">-</span></p>
+<p><span class="font-bold text-on-surface-variant">Date & Time:</span> <span id="summary-datetime" class="font-semibold text-on-surface">-</span></p>
+</div>
+</div>
+</div>
+</section>
+<!-- Navigation Actions -->
+<div class="pt-8 flex items-center justify-between" id="form-actions-bar">
+<button class="hidden group flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors" id="prev-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+<span class="font-button text-button uppercase tracking-widest">Back</span>
+</button>
+<div class="flex-1"></div>
+<button class="bg-primary text-white font-button text-button uppercase tracking-[0.2em] px-10 py-5 hover:bg-on-primary-container transition-all active:scale-95 animate-pulse" id="next-btn" type="button">
+Next: Therapist
+</button>
+<button class="hidden bg-primary text-white font-button text-button uppercase tracking-[0.2em] px-10 py-5 hover:bg-on-primary-container transition-all active:scale-95" id="submit-btn" type="submit">
+CONFIRM APPOINTMENT
+</button>
+</div>
+</form>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full border-t border-outline-variant/20"><div class="grid grid-cols-1 md:grid-cols-4 gap-stack-lg px-gutter py-section-gap max-w-container-max mx-auto"><div class="md:col-span-2"><div class="font-headline-lg text-headline-lg text-on-surface mb-6">Paradise Salon &amp; Spa</div><p class="text-on-surface-variant font-body-md max-w-sm mb-8">A fusion of therapeutic expertise and peaceful wellness. Curated relaxation for the modern soul.</p><div class="mb-8 space-y-2"><div class="flex items-center gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-[20px]">call</span><span class="font-body-md">+91 84378 43857</span></div><div class="flex items-start gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-[20px]">location_on</span><span class="font-body-md">First Floor, SCO No. 5A, Madhya Marg, Beside Nick Bakers, Sector 7, Chandigarh, 160019</span></div></div><div class="flex gap-6"><a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a><a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">location_on</span></a><a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a></div><div class="mt-8 flex flex-wrap gap-4"><span class="px-3 py-1 border border-outline-variant/30 rounded-full text-[10px] uppercase tracking-widest text-on-surface-variant">LGBTQ+ Friendly</span></div></div><div><h4 class="font-label-caps text-on-surface uppercase mb-6 opacity-50">Quick Links</h4><ul class="space-y-4"><li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="services.html">Services</a></li><li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="gallery.html">Gallery</a></li><li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="services.html">Services</a></li><li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="book_appointment.html">Contact</a></li></ul></div><div><h4 class="font-label-caps text-on-surface uppercase mb-6 opacity-50">Legal</h4><ul class="space-y-4"><li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a></li><li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a></li><li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Accessibility</a></li></ul></div></div><div class="border-t border-outline-variant/20 py-8 px-gutter"><div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4"><p class="text-on-surface-variant font-body-md text-sm opacity-50 uppercase tracking-widest">© 2026 PARADISE SALON &amp; SPA. ALL RIGHTS RESERVED.</p><div class="flex items-center gap-1"><span class="text-on-surface-variant opacity-50 text-[10px] uppercase tracking-widest">Inspired by Tradition</span><span class="w-1 h-1 bg-primary rounded-full"></span><span class="text-on-surface-variant opacity-50 text-[10px] uppercase tracking-widest">Refined for You</span></div></div></div></footer>
+<script>
+        let currentStep = 1;
+        const totalSteps = 3;
+        
+        const nextBtn = document.getElementById('next-btn');
+        const prevBtn = document.getElementById('prev-btn');
+        const submitBtn = document.getElementById('submit-btn');
+        const steps = [
+            document.getElementById('step-1'),
+            document.getElementById('step-2'),
+            document.getElementById('step-3')
+        ];
+        const indicators = [
+            document.getElementById('step-indicator-1'),
+            document.getElementById('step-indicator-2'),
+            document.getElementById('step-indicator-3')
+        ];
+        
+        const form = document.getElementById('booking-form');
+        const dateInput = document.getElementById('booking-date');
+        const timeInput = document.getElementById('booking-time-input');
+        const nameInput = document.getElementById('contact-name');
+        const emailInput = document.getElementById('contact-email');
+        const phoneInput = document.getElementById('contact-phone');
+        const errorDiv = document.getElementById('validation-error');
+        
+        const summaryService = document.getElementById('summary-service');
+        const summaryTherapist = document.getElementById('summary-therapist');
+        const summaryDatetime = document.getElementById('summary-datetime');
+
+        function getSelectedServiceText() {
+            const selectedRadio = document.querySelector('input[name="service"]:checked');
+            if (selectedRadio) {
+                const labelElement = selectedRadio.closest('label');
+                const title = labelElement.querySelector('.font-button').innerText;
+                const price = labelElement.querySelector('.font-label-caps').innerText;
+                return `${title} (${price})`;
+            }
+            return '-';
+        }
+
+        function getSelectedTherapistText() {
+            const selectedRadio = document.querySelector('input[name="specialist"]:checked');
+            if (selectedRadio) {
+                const labelElement = selectedRadio.closest('label');
+                const name = labelElement.querySelector('.font-button').innerText;
+                const role = labelElement.querySelector('.text-xs').innerText;
+                return `${name} (${role})`;
+            }
+            return '-';
+        }
+
+        function updateSummary() {
+            summaryService.innerText = getSelectedServiceText();
+            summaryTherapist.innerText = getSelectedTherapistText();
+            
+            const dateVal = dateInput.value;
+            const timeVal = timeInput.value;
+            
+            if (dateVal && timeVal) {
+                summaryDatetime.innerText = `${dateVal} at ${timeVal}`;
+            } else if (dateVal) {
+                summaryDatetime.innerText = `${dateVal} (Select a time slot)`;
+            } else if (timeVal) {
+                summaryDatetime.innerText = `Select date (Time: ${timeVal})`;
+            } else {
+                summaryDatetime.innerText = '-';
+            }
+        }
+
+        // Add event listeners to update summary live
+        document.querySelectorAll('input[name="service"]').forEach(el => {
+            el.addEventListener('change', updateSummary);
+        });
+        document.querySelectorAll('input[name="specialist"]').forEach(el => {
+            el.addEventListener('change', updateSummary);
+        });
+        dateInput.addEventListener('input', updateSummary);
+
+        function updateUI() {
+            // Update steps visibility
+            steps.forEach((step, idx) => {
+                if (idx + 1 === currentStep) {
+                    step.classList.remove('hidden');
+                    step.classList.add('block', 'animate-in', 'fade-in', 'slide-in-from-right-4', 'duration-500');
+                } else {
+                    step.classList.add('hidden');
+                }
+            });
+
+            // Update indicators
+            indicators.forEach((ind, idx) => {
+                const stepNum = idx + 1;
+                if (stepNum < currentStep) {
+                    ind.classList.remove('text-outline-variant', 'text-primary');
+                    ind.classList.add('text-on-surface-variant', 'opacity-60');
+                } else if (stepNum === currentStep) {
+                    ind.classList.remove('text-outline-variant', 'text-on-surface-variant');
+                    ind.classList.add('text-primary');
+                } else {
+                    ind.classList.add('text-outline-variant');
+                    ind.classList.remove('text-primary', 'text-on-surface-variant');
+                }
+            });
+
+            // Update buttons
+            if (currentStep === 1) {
+                prevBtn.classList.add('hidden');
+                nextBtn.innerText = 'Next: Therapist';
+                nextBtn.classList.remove('hidden');
+                nextBtn.classList.add('animate-pulse');
+                submitBtn.classList.add('hidden');
+            } else if (currentStep === 2) {
+                prevBtn.classList.remove('hidden');
+                nextBtn.innerText = 'Next: Schedule';
+                nextBtn.classList.remove('hidden');
+                nextBtn.classList.remove('animate-pulse');
+                submitBtn.classList.add('hidden');
+            } else {
+                prevBtn.classList.remove('hidden');
+                nextBtn.classList.add('hidden');
+                submitBtn.classList.remove('hidden');
+                updateSummary();
+            }
+        }
+
+        nextBtn.addEventListener('click', () => {
+            if (currentStep < totalSteps) {
+                currentStep++;
+                updateUI();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        });
+
+        prevBtn.addEventListener('click', () => {
+            if (currentStep > 1) {
+                currentStep--;
+                updateUI();
+            }
+        });
+
+        // Time slot selection logic
+        document.querySelectorAll('.time-slot-btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                if(btn.classList.contains('cursor-not-allowed')) return;
+                
+                document.querySelectorAll('.time-slot-btn').forEach(b => {
+                    b.classList.remove('bg-primary', 'text-white', 'border-primary');
+                    b.classList.add('border-outline-variant/40');
+                });
+                
+                btn.classList.add('bg-primary', 'text-white', 'border-primary');
+                btn.classList.remove('border-outline-variant/40');
+                
+                timeInput.value = btn.getAttribute('data-time');
+                errorDiv.classList.add('hidden');
+                updateSummary();
+            });
+        });
+
+        // Form submission success handling
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Validate step 3 inputs
+            if (!dateInput.value || !timeInput.value || !nameInput.value || !emailInput.value || !phoneInput.value) {
+                errorDiv.classList.remove('hidden');
+                errorDiv.innerText = "Please fill in the date, time slot, name, email, and phone number.";
+                return;
+            }
+            
+            errorDiv.classList.add('hidden');
+            
+            // Collect selections for confirmation
+            const confName = nameInput.value;
+            const confEmail = emailInput.value;
+            const confPhone = phoneInput.value;
+            const confService = getSelectedServiceText();
+            const confTherapist = getSelectedTherapistText();
+            const confDate = dateInput.value;
+            const confTime = timeInput.value;
+            
+            // Replace form content with confirmation screen
+            const container = form.parentElement;
+            container.innerHTML = `
+                <div class="text-center py-12 space-y-8 animate-in fade-in duration-700">
+                    <span class="material-symbols-outlined text-7xl text-primary block mx-auto text-center">check_circle</span>
+                    <h3 class="font-headline-lg text-3xl text-on-surface">Booking Confirmed!</h3>
+                    <p class="font-body-md text-on-surface-variant max-w-md mx-auto">
+                        Thank you, <strong class="text-on-surface">${confName}</strong>. Your session has been successfully scheduled. A confirmation email and calendar invite have been sent to <strong class="text-on-surface">${confEmail}</strong>.
+                    </p>
+                    <div class="max-w-md mx-auto p-6 bg-surface-container-low border border-outline-variant/30 rounded-lg text-left space-y-4">
+                        <h4 class="font-label-caps text-xs text-primary uppercase tracking-widest border-b border-outline-variant/20 pb-2">Appointment Details</h4>
+                        <p><span class="font-bold text-on-surface-variant">Treatment:</span> <span class="font-semibold text-on-surface">${confService}</span></p>
+                        <p><span class="font-bold text-on-surface-variant">Therapist:</span> <span class="font-semibold text-on-surface">${confTherapist}</span></p>
+                        <p><span class="font-bold text-on-surface-variant">Date:</span> <span class="font-semibold text-on-surface">${confDate}</span></p>
+                        <p><span class="font-bold text-on-surface-variant">Time:</span> <span class="font-semibold text-on-surface">${confTime}</span></p>
+                        <p><span class="font-bold text-on-surface-variant">Contact Phone:</span> <span class="font-semibold text-on-surface">${confPhone}</span></p>
+                    </div>
+                    <div class="pt-6">
+                        <a href="index.html" class="bg-primary text-white font-button text-button uppercase tracking-[0.2em] px-8 py-4 hover:bg-on-primary-container transition-all inline-block hover:scale-105 duration-200">Back to Home</a>
+                    </div>
+                </div>
+            `;
+        });
+        
+        // Initialize summary on page load
+        updateSummary();
+
+        // Navigation scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            const inner = nav.querySelector('div');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-white', 'shadow-md');
+                nav.classList.remove('bg-surface/80');
+                inner.classList.add('py-2');
+                inner.classList.remove('py-3.5');
+            } else {
+                nav.classList.add('bg-surface/80');
+                nav.classList.remove('bg-white', 'shadow-md');
+                inner.classList.add('py-3.5');
+                inner.classList.remove('py-2');
+            }
+        });
+    </script>
+
+    <!-- Page Switcher Toggle JS -->
+    <script>
+        (function() {
+            const switcherBtn = document.getElementById('page-switcher-btn');
+            const switcherDropdown = document.getElementById('page-switcher-dropdown');
+            if (switcherBtn && switcherDropdown) {
+                switcherBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const isExpanded = switcherBtn.getAttribute('aria-expanded') === 'true';
+                    switcherBtn.setAttribute('aria-expanded', !isExpanded);
+                    switcherDropdown.classList.toggle('hidden');
+                });
+                document.addEventListener('click', () => {
+                    switcherBtn.setAttribute('aria-expanded', 'false');
+                    switcherDropdown.classList.add('hidden');
+                });
+            }
+        })();
+    </script>
+</body></html>

@@ -1,0 +1,716 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Paradise Salon & Spa | Massage Spa & Wellness Center Chandigarh</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Manrope:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Design System Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "surface-container-low": "#f4f3f3",
+                "surface-variant": "#e3e2e2",
+                "tertiary-container": "#cacac8",
+                "on-primary-fixed-variant": "#004f50",
+                "surface-container-lowest": "#ffffff",
+                "secondary-container": "#e4e2e1",
+                "tertiary": "#5e5e5d",
+                "outline": "#6e7979",
+                "on-primary-container": "#005f5f",
+                "inverse-surface": "#2f3031",
+                "surface-tint": "#006a6a",
+                "secondary-fixed-dim": "#c8c6c5",
+                "on-tertiary-container": "#545554",
+                "error-container": "#ffdad6",
+                "on-secondary-fixed": "#1b1c1c",
+                "primary-fixed-dim": "#7ad5d5",
+                "surface-dim": "#dbdad9",
+                "outline-variant": "#bdc9c8",
+                "primary": "#006a6a",
+                "surface-container": "#efeded",
+                "background": "#faf9f9",
+                "on-error-container": "#93000a",
+                "surface": "#faf9f9",
+                "on-tertiary": "#ffffff",
+                "tertiary-fixed-dim": "#c7c6c5",
+                "primary-container": "#7ed9d9",
+                "secondary-fixed": "#e4e2e1",
+                "secondary": "#5f5e5e",
+                "inverse-primary": "#7ad5d5",
+                "on-background": "#1b1c1c",
+                "on-secondary-container": "#656464",
+                "surface-bright": "#faf9f9",
+                "on-secondary": "#ffffff",
+                "on-primary": "#ffffff",
+                "inverse-on-surface": "#f2f0f0",
+                "surface-container-high": "#e9e8e8",
+                "on-tertiary-fixed": "#1a1c1b",
+                "surface-container-highest": "#e3e2e2",
+                "on-tertiary-fixed-variant": "#464746",
+                "on-error": "#ffffff",
+                "on-primary-fixed": "#002020",
+                "on-surface-variant": "#3e4949",
+                "primary-fixed": "#97f2f2",
+                "error": "#ba1a1a",
+                "tertiary-fixed": "#e3e2e0",
+                "on-surface": "#1b1c1c",
+                "on-secondary-fixed-variant": "#474747"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "section-gap": "8rem",
+                "margin-x": "1.5rem",
+                "container-max": "1280px",
+                "gutter": "2rem",
+                "stack-md": "1.5rem",
+                "stack-sm": "0.5rem",
+                "stack-lg": "3rem"
+            },
+            "fontFamily": {
+                "headline-md": ["Playfair Display"],
+                "display-lg": ["Playfair Display"],
+                "headline-lg": ["Playfair Display"],
+                "body-lg": ["Manrope"],
+                "label-caps": ["Manrope"],
+                "body-md": ["Manrope"],
+                "display-lg-mobile": ["Playfair Display"],
+                "button": ["Manrope"],
+                "headline-lg-mobile": ["Playfair Display"]
+            },
+            "fontSize": {
+                "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                "body-lg": ["18px", {"lineHeight": "1.7", "fontWeight": "400"}],
+                "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                "button": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                "headline-lg-mobile": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-shadow-elegant {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .header-glass {
+            backdrop-filter: blur(8px);
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+        .header-scrolled {
+            background-color: #ffffff !important;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+
+        /* Motion States */
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .reveal-up {
+                transition: none !important;
+                transform: none !important;
+                opacity: 1 !important;
+            }
+            .group:hover .group-hover\:scale-110,
+            .hover\:scale-105:hover,
+            .hover\:scale-95:hover {
+                transform: none !important;
+            }
+            #shader-bg {
+                display: none !important;
+            }
+        }
+
+        #shader-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 5;
+            opacity: 0.15;
+            pointer-events: none;
+        }
+
+        /* Custom Cursor styling */
+        #custom-cursor {
+            width: 20px;
+            height: 20px;
+            background: rgba(0, 106, 106, 0.3);
+            border-radius: 50%;
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            transition: transform 0.1s ease-out;
+            transform: translate(-50%, -50%);
+            display: none;
+        }
+        @media (pointer: fine) {
+            #custom-cursor { display: block; }
+        }
+
+        /* Carousel Styles */
+        .carousel-slide {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: opacity 2.5s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 0;
+        }
+        .carousel-slide.active {
+            opacity: 1;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- Shader Background -->
+<canvas height="1616" id="shader-bg" width="933"></canvas>
+<div id="custom-cursor" style="left: 505px; top: 430px; transform: translate(-50%, -50%) scale(1);"></div>
+<!-- Top Navigation Bar -->
+<nav class="bg-transparent sticky top-0 transition-all duration-300 z-50 w-full px-margin-x py-3" id="top-nav">
+<div class="flex justify-between items-center max-w-container-max mx-auto">
+<!-- Brand Logo & Page Switcher -->
+<div class="flex items-center gap-3">
+    <!-- Hamburger Page Switcher -->
+    <div class="relative inline-block text-left">
+        <button id="page-switcher-btn" class="flex items-center justify-center p-2 text-primary hover:text-on-primary-container rounded-md hover:bg-surface-container transition-colors focus:outline-none" aria-haspopup="true" aria-expanded="false">
+            <span class="material-symbols-outlined text-[28px] leading-none font-bold">menu</span>
+        </button>
+        <div id="page-switcher-dropdown" class="hidden absolute left-0 mt-3 w-56 rounded-xl bg-white text-on-background shadow-xl border border-outline-variant/30 focus:outline-none z-[100] transition-all py-2">
+            <a href="index.html" class="flex items-center gap-3 px-5 py-3.5 text-sm hover:bg-surface-container transition-colors text-on-background font-body-md" role="menuitem">
+                <span class="material-symbols-outlined text-[20px] text-primary">home</span>
+                <span class="font-medium text-sm">Home</span>
+            </a>
+            <a href="services.html" class="flex items-center gap-3 px-5 py-3.5 text-sm hover:bg-surface-container transition-colors text-on-background font-body-md" role="menuitem">
+                <span class="material-symbols-outlined text-[20px] text-primary">spa</span>
+                <span class="font-medium text-sm">Services</span>
+            </a>
+            <a href="gallery.html" class="flex items-center gap-3 px-5 py-3.5 text-sm hover:bg-surface-container transition-colors text-on-background font-body-md" role="menuitem">
+                <span class="material-symbols-outlined text-[20px] text-primary">photo_library</span>
+                <span class="font-medium text-sm">Gallery</span>
+            </a>
+            <a href="book_appointment.html" class="flex items-center gap-3 px-5 py-3.5 text-sm hover:bg-surface-container transition-colors text-on-background font-body-md" role="menuitem">
+                <span class="material-symbols-outlined text-[20px] text-primary">event</span>
+                <span class="font-medium text-sm">Book Appointment</span>
+            </a>
+        </div>
+    </div>
+    <!-- Brand Logo -->
+    <a class="font-display-lg text-2xl font-bold tracking-tight transition-transform hover:scale-105 active:scale-95 text-primary" href="index.html">Paradise Salon & Spa</a>
+</div>
+<!-- Navigation Links -->
+<div class="hidden md:flex items-center gap-8">
+<a class="font-button text-button uppercase tracking-widest text-primary border-b-2 border-primary pb-1 transition-all" href="index.html">Home</a>
+<a class="font-button text-button uppercase tracking-widest hover:text-primary-container transition-all hover:translate-y-[-2px] text-on-surface-variant" href="services.html">Services</a>
+<a class="font-button text-button uppercase tracking-widest hover:text-primary-container transition-all hover:translate-y-[-2px] text-on-surface-variant" href="#about">About</a>
+<a class="font-button text-button uppercase tracking-widest hover:text-primary-container transition-all hover:translate-y-[-2px] text-on-surface-variant" href="gallery.html">Gallery</a>
+<a class="font-button text-button uppercase tracking-widest hover:text-primary-container transition-all hover:translate-y-[-2px] text-on-surface-variant" href="book_appointment.html">Book</a>
+</div>
+<!-- Trailing Action -->
+<a href="book_appointment.html" class="font-button text-button uppercase tracking-widest px-6 py-2 bg-primary text-on-primary hover:bg-on-primary-fixed-variant transition-all scale-95 hover:scale-100 hover:shadow-lg duration-200 hidden md:block text-center">CONTACT US</a>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-screen min-h-[700px] flex items-center -mt-24 overflow-hidden">
+<!-- Carousel Container -->
+<div class="absolute inset-0 z-0" id="hero-carousel">
+<div class="carousel-slide active">
+<img alt="Luxury massage therapy room" class="w-full h-full object-cover" src="assets/img_6a87e70e55cb.jpg">
+</div>
+<div class="carousel-slide">
+<img alt="Serene relaxation lounge area" class="w-full h-full object-cover" src="assets/img_24fb46b292ed.jpg">
+</div>
+<div class="carousel-slide">
+<img alt="Therapeutic massage oils and stones" class="w-full h-full object-cover" src="assets/img_9a86caf0242c.jpg">
+</div>
+<!-- Shared Overlay -->
+<div class="absolute inset-0 bg-black/30 z-[2]"></div>
+</div>
+
+<div class="relative z-10 max-w-container-max mx-auto px-margin-x w-full">
+<div class="max-w-2xl reveal-up active" id="hero-content">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-6 leading-tight text-shadow-elegant">
+                WHERE WELLNESS <br> MEETS LUXURY
+            </h1>
+<p class="font-body-lg text-white/90 mb-10 max-w-lg text-shadow-elegant">
+                We believe that true beauty and wellness come from a harmonious balance of mind, body, and spirit. Experience therapeutic precision in a luxury retreat.
+            </p>
+<div class="flex flex-col gap-6">
+<div class="flex flex-wrap gap-4">
+<a href="book_appointment.html" class="px-8 py-4 bg-primary-container text-on-primary-container font-button uppercase tracking-widest transition-all hover:scale-105 hover:shadow-xl active:scale-95 block text-center">BOOK NOW</a>
+<div class="bg-white/90 p-4 shadow-xl flex items-center gap-4 backdrop-blur-sm self-start transition-all hover:translate-y-[-4px] hover:shadow-2xl">
+<div class="text-on-primary-container">
+<p class="font-label-caps text-xs uppercase opacity-70">Special for new clients!</p>
+<p class="font-bold text-xl">20% OFF WELLNESS THERAPIES</p>
+</div>
+<img alt="Special offer thumbnail" class="w-16 h-16 object-cover rounded-full border-2 border-primary/20" src="assets/img_9a86caf0242c.jpg">
+</div>
+</div>
+<div class="flex items-center gap-3 bg-black/30 backdrop-blur-md p-3 rounded-lg w-fit mt-4">
+<span class="font-bold text-white text-lg">Google Rating</span>
+<div class="flex text-yellow-400 text-lg">★★★★★</div>
+<span class="text-white font-button text-sm tracking-widest">4.6/5.0 <span class="opacity-80">(209 REVIEWS)</span></span>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- About Us Section -->
+<section id="about" class="py-section-gap max-w-container-max mx-auto px-margin-x reveal-up active">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="space-y-stack-lg">
+<div class="space-y-stack-sm">
+<span class="font-label-caps text-primary uppercase tracking-widest">ABOUT US</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg">REDISCOVER YOUR BEST SELF</h2>
+</div>
+<div class="relative group overflow-hidden rounded-lg shadow-lg">
+<img alt="Spa treatment relaxation" class="w-full aspect-[4/3] object-cover transition-all duration-1000 group-hover:scale-105" src="assets/img_46d0f2fb5023.jpg">
+<div class="absolute -bottom-10 -left-10 bg-surface-container-low p-8 max-w-xs hidden lg:block border border-outline-variant/30 shadow-2xl transition-all duration-500 group-hover:translate-x-2 group-hover:-translate-y-2">
+<p class="font-label-caps text-xs mb-2">PLANNING YOUR VISIT?</p>
+<p class="font-body-md text-sm mb-4">First time visiting our Spa? Speed up your check-in so by the time you arrive you are ready to relax!</p>
+<a class="font-button text-xs underline underline-offset-8 decoration-primary hover:text-primary transition-all group/link" href="book_appointment.html">
+                            BOOK NOW <span class="inline-block transition-transform group-hover/link:translate-x-2">→</span>
+</a>
+</div>
+</div>
+</div>
+<div class="md:pl-12 space-y-stack-md">
+<h3 class="font-headline-md text-headline-md">At Paradise Salon & Spa</h3>
+<p class="font-body-lg text-on-surface-variant">
+                    We are dedicated to providing a clean, peaceful, and hygienic sanctuary where our guests can reduce stress, relieve muscle tension, recover from fatigue, and improve overall well-being. Located in Sector 7, Chandigarh, we combine the tranquility of a premium spa with the professional care of experienced therapists.
+                </p>
+<p class="font-body-md text-on-surface-variant">
+                    Our therapeutic massages and body relaxation treatments are designed to reduce body pain and mental anxiety, using only premium-quality oils and customized wellness plans tailored to your specific needs.
+                </p>
+<a href="services.html" class="inline-block mt-4 px-8 py-3 border border-on-background font-button uppercase tracking-widest hover:bg-on-background hover:text-background transition-all hover:scale-105 active:scale-95 shadow-sm hover:shadow-lg">
+                    EXPLORE SERVICES
+                </a>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="bg-surface-container py-section-gap reveal-up active">
+<div class="max-w-container-max mx-auto px-margin-x">
+<div class="mb-16 space-y-stack-sm">
+<span class="font-label-caps text-primary uppercase tracking-widest">OUR SERVICES</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg">ENHANCE YOUR WELL-BEING <br> AND BEAUTY</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Service Card 1 -->
+<div class="group relative overflow-hidden bg-background shadow-md transition-all duration-500 hover:shadow-2xl hover:scale-[1.02]">
+<div class="aspect-[3/4] overflow-hidden">
+<img alt="Therapeutic Massage" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" src="assets/img_a900adbd8dd8.jpg">
+</div>
+<div class="absolute top-4 right-4 translate-y-2 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+<span class="bg-black/80 text-white text-[10px] font-button px-3 py-1 uppercase tracking-widest">Massage <span class="ml-1">→</span></span>
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-xl mb-2 group-hover:text-primary transition-colors">Therapeutic Massage</h4>
+<p class="text-sm text-on-surface-variant line-clamp-2">Experience professional deep tissue and body massage therapies to alleviate fatigue and stress.</p>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="group relative overflow-hidden bg-background shadow-md transition-all duration-500 hover:shadow-2xl hover:scale-[1.02]">
+<div class="aspect-[3/4] overflow-hidden">
+<img alt="Wellness Therapy" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" src="assets/img_838640656d57.jpg">
+</div>
+<div class="absolute top-4 right-4 translate-y-2 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+<span class="bg-black/80 text-white text-[10px] font-button px-3 py-1 uppercase tracking-widest">Wellness <span class="ml-1">→</span></span>
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-xl mb-2 group-hover:text-primary transition-colors">Wellness Therapy</h4>
+<p class="text-sm text-on-surface-variant line-clamp-2">Restore your natural body harmony with customized skin and muscle rejuvenation treatments.</p>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="group relative overflow-hidden bg-background shadow-md transition-all duration-500 hover:shadow-2xl hover:scale-[1.02]">
+<div class="aspect-[3/4] overflow-hidden">
+<img alt="Stress Relief Treatments" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" src="assets/img_46d0f2fb5023.jpg">
+</div>
+<div class="absolute top-4 right-4 translate-y-2 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+<span class="bg-black/80 text-white text-[10px] font-button px-3 py-1 uppercase tracking-widest">Stress Relief <span class="ml-1">→</span></span>
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-xl mb-2 group-hover:text-primary transition-colors">Stress Relief Treatments</h4>
+<p class="text-sm text-on-surface-variant line-clamp-2">Immerse yourself in peaceful self-care rituals designed to soothe mental anxiety and stiffness.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Promotion Section -->
+<section class="relative bg-[#a2e8e8] overflow-hidden py-24 md:py-32 reveal-up active">
+<div class="max-w-container-max mx-auto px-margin-x flex flex-col md:flex-row items-center justify-between gap-12 relative z-10">
+<div class="max-w-xl text-on-primary-fixed">
+<span class="font-label-caps text-xs uppercase tracking-[0.2em] opacity-80 mb-4 block">SPECIALS</span>
+<h2 class="font-headline-lg text-4xl md:text-6xl mb-8 leading-tight">NEW CLIENTS <br> PROMOTION</h2>
+<div class="space-y-4">
+<div class="bg-white/40 backdrop-blur-md p-6 border-l-4 border-primary transition-all hover:translate-x-4 hover:bg-white/60 cursor-default">
+<p class="font-button text-lg tracking-widest">THERAPEUTIC MASSAGE ₹1200!</p>
+</div>
+<div class="bg-white/40 backdrop-blur-md p-6 border-l-4 border-primary transition-all hover:translate-x-4 hover:bg-white/60 cursor-default">
+<p class="font-button text-lg tracking-widest">20% OFF ALL WELLNESS THERAPIES</p>
+</div>
+</div>
+</div>
+<div class="relative w-full max-w-md group">
+<div class="aspect-square relative transition-transform duration-700 group-hover:scale-105">
+<div class="absolute inset-0 z-10 pointer-events-none bg-no-repeat bg-contain bg-center opacity-90" style="background-image: url(&quot;https://www.transparenttextures.com/patterns/pinstriped-suit.png&quot;);"></div>
+<img alt="Promotion model spa therapy" class="w-full h-full object-cover rounded-full shadow-2xl border-8 border-white/20 transition-transform duration-1000 group-hover:rotate-3" src="assets/img_a900adbd8dd8.jpg">
+</div>
+</div>
+</div>
+<!-- Abstract background elements -->
+<div class="absolute -top-24 -right-24 w-96 h-96 bg-primary/10 rounded-full blur-3xl animate-pulse"></div>
+<div class="absolute -bottom-24 -left-24 w-96 h-96 bg-primary/10 rounded-full blur-3xl animate-pulse" style="animation-delay: 2s;"></div>
+</section>
+<!-- Brands Section -->
+<section class="py-section-gap max-w-container-max mx-auto px-margin-x reveal-up active bg-surface-container-low">
+<div class="text-center mb-16">
+<span class="font-label-caps text-primary uppercase tracking-widest mb-2 block">SPECIALS</span>
+<h2 class="font-headline-lg">BRANDS WE TRUST</h2>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 border-t border-l border-outline-variant/30">
+<!-- Brand Items -->
+<div class="h-32 flex items-center justify-center p-8 border-r border-b border-outline-variant/30 grayscale opacity-70 hover:grayscale-0 hover:opacity-100 transition-all cursor-pointer hover:bg-surface-container-low group">
+<span class="font-display-lg text-lg italic text-secondary group-hover:scale-110 transition-transform">REVANESSE</span>
+</div>
+<div class="h-32 flex items-center justify-center p-8 border-r border-b border-outline-variant/30 grayscale opacity-70 hover:grayscale-0 hover:opacity-100 transition-all cursor-pointer hover:bg-surface-container-low group">
+<span class="font-headline-md text-lg text-secondary group-hover:scale-110 transition-transform">ZO SKIN HEALTH</span>
+</div>
+<div class="h-32 flex items-center justify-center p-8 border-r border-b border-outline-variant/30 grayscale opacity-70 hover:grayscale-0 hover:opacity-100 transition-all cursor-pointer hover:bg-surface-container-low group">
+<span class="font-display-lg text-lg font-bold text-secondary group-hover:scale-110 transition-transform">Restylane</span>
+</div>
+<div class="h-32 flex items-center justify-center p-8 border-r border-b border-outline-variant/30 grayscale opacity-70 hover:grayscale-0 hover:opacity-100 transition-all cursor-pointer hover:bg-surface-container-low group">
+<span class="font-headline-md text-lg uppercase tracking-widest text-secondary group-hover:scale-110 transition-transform">BOTOX</span>
+</div>
+<div class="h-32 flex items-center justify-center p-8 border-r border-b border-outline-variant/30 grayscale opacity-70 hover:grayscale-0 hover:opacity-100 transition-all cursor-pointer hover:bg-surface-container-low group">
+<span class="font-display-lg text-lg text-secondary italic group-hover:scale-110 transition-transform">Juvéderm</span>
+</div>
+<div class="h-32 flex items-center justify-center p-8 border-r border-b border-outline-variant/30 grayscale opacity-70 hover:grayscale-0 hover:opacity-100 transition-all cursor-pointer hover:bg-surface-container-low group">
+<span class="font-headline-md text-lg text-secondary group-hover:scale-110 transition-transform">Latisse</span>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-section-gap bg-background reveal-up active">
+<div class="max-w-container-max mx-auto px-margin-x">
+<div class="mb-16">
+<span class="font-label-caps text-primary uppercase tracking-widest mb-2 block">TESTIMONIALS</span>
+<h2 class="font-headline-lg">WHAT OUR CLIENTS <br> ARE SAYING</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Testimonial 1 -->
+<div class="bg-surface-container-low p-10 flex flex-col justify-between border border-transparent hover:border-primary/20 transition-all duration-500 group hover:shadow-xl hover:-translate-y-2">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary/30 mb-6 group-hover:text-primary transition-all group-hover:scale-110 block">format_quote</span>
+<p class="font-body-md text-on-surface-variant italic leading-relaxed mb-8">
+                            "Amazing experience with the best staff and services. The setup is extremely clean and neat, and the massage therapy is incredibly professional and relaxing."
+                        </p>
+</div>
+<div class="border-t border-outline-variant/30 pt-6">
+<p class="font-button text-sm">Gurpreet S.</p>
+<p class="text-xs text-outline uppercase tracking-widest">WORKING PROFESSIONAL</p>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-surface-container-low p-10 flex flex-col justify-between border border-transparent hover:border-primary/20 transition-all duration-500 group hover:shadow-xl hover:-translate-y-2">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary/30 mb-6 group-hover:text-primary transition-all group-hover:scale-110 block">format_quote</span>
+<p class="font-body-md text-on-surface-variant italic leading-relaxed mb-8">
+                            "Professional and well-trained staff. Polite team and excellent massage therapy that targeted my muscle stiffness perfectly. Reasonable prices for this level of service."
+                        </p>
+</div>
+<div class="border-t border-outline-variant/30 pt-6">
+<p class="font-button text-sm">Priya K.</p>
+<p class="text-xs text-outline uppercase tracking-widest">WELLNESS SEEKER</p>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-surface-container-low p-10 flex flex-col justify-between border border-transparent hover:border-primary/20 transition-all duration-500 group hover:shadow-xl hover:-translate-y-2">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary/30 mb-6 group-hover:text-primary transition-all group-hover:scale-110 block">format_quote</span>
+<p class="font-body-md text-on-surface-variant italic leading-relaxed mb-8">
+                            "Great place with amazing services at economical pricing. Personal facilities and very cooperative staff. The peaceful ambience makes it the best spa near Sector 7."
+                        </p>
+</div>
+<div class="border-t border-outline-variant/30 pt-6">
+<p class="font-button text-sm">Amit R.</p>
+<p class="text-xs text-outline uppercase tracking-widest">CORPORATE EMPLOYEE</p>
+</div>
+</div>
+</div>
+<div class="mt-12 flex justify-end gap-4">
+<button class="w-12 h-12 flex items-center justify-center border border-outline-variant rounded-full hover:bg-primary hover:text-white transition-all hover:scale-110 active:scale-95 group">
+<span class="material-symbols-outlined transition-transform group-hover:-translate-x-1">arrow_back</span>
+</button>
+<button class="w-12 h-12 flex items-center justify-center border border-outline-variant rounded-full hover:bg-primary hover:text-white transition-all hover:scale-110 active:scale-95 group">
+<span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-white text-on-surface pt-section-gap pb-12 relative overflow-hidden border-t border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-x relative z-10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter mb-20">
+<!-- Branding -->
+<div class="space-y-6">
+<h2 class="font-headline-md text-primary font-bold transition-transform hover:translate-x-2 inline-block">Paradise Salon & Spa</h2>
+<p class="font-body-md text-sm max-w-xs text-on-surface-variant">Book your therapeutic massage session today!<br>Phone: +91 84378 43857<br>Address: First Floor, SCO No. 5A, Madhya Marg, Beside Nick Bakers, Sector 7, Chandigarh, 160019</p>
+<div class="flex gap-2 mt-2 flex-wrap">
+<span class="text-xs border border-primary/20 text-primary px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">diversity_3</span> LGBTQ+ Friendly
+</span>
+</div>
+<div class="flex gap-4 pt-2">
+<a class="w-10 h-10 flex items-center justify-center rounded-full border border-outline/30 text-on-surface-variant hover:bg-primary hover:text-white transition-all hover:scale-110 hover:-translate-y-1" href="#">
+<span class="material-symbols-outlined text-sm">public</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center rounded-full border border-outline/30 text-on-surface-variant hover:bg-primary hover:text-white transition-all hover:scale-110 hover:-translate-y-1" href="#">
+<span class="material-symbols-outlined text-sm">chat</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center rounded-full border border-outline/30 text-on-surface-variant hover:bg-primary hover:text-white transition-all hover:scale-110 hover:-translate-y-1" href="#">
+<span class="material-symbols-outlined text-sm">alternate_email</span>
+</a>
+</div>
+</div>
+<!-- Navigation -->
+<div class="space-y-6">
+<h4 class="font-headline-md text-primary font-bold">Menu</h4>
+<ul class="space-y-3 font-body-md">
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors underline-offset-4 hover:underline inline-block hover:translate-x-2 duration-300" href="index.html">Home</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors underline-offset-4 hover:underline inline-block hover:translate-x-2 duration-300" href="#about">About us</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors underline-offset-4 hover:underline inline-block hover:translate-x-2 duration-300" href="services.html">Services</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors underline-offset-4 hover:underline inline-block hover:translate-x-2 duration-300" href="gallery.html">Gallery</a></li>
+</ul>
+</div>
+<!-- Fast Links -->
+<div class="space-y-6">
+<h4 class="font-headline-md text-primary font-bold">Fast Links</h4>
+<ul class="space-y-3 font-body-md">
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors underline-offset-4 hover:underline inline-block hover:translate-x-2 duration-300" href="book_appointment.html">Book</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors underline-offset-4 hover:underline inline-block hover:translate-x-2 duration-300" href="#">Privacy Policy</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors underline-offset-4 hover:underline inline-block hover:translate-x-2 duration-300" href="book_appointment.html">Contact us</a></li>
+</ul>
+</div>
+<!-- Newsletter -->
+<div class="space-y-6">
+<h4 class="font-headline-md text-primary font-bold uppercase text-sm tracking-widest">SUBSCRIBE TO OUR NEWSLETTER</h4>
+<p class="text-sm text-on-surface-variant">Stay up-to-date with the latest news, promotions, and exclusive wellness offers!</p>
+<form class="flex flex-col gap-3 group/form">
+<label class="text-[10px] font-label-caps uppercase tracking-widest text-on-surface-variant/70" for="footer-email">Email Address</label>
+<div class="flex border border-outline/30 rounded-lg overflow-hidden bg-surface-container-low">
+<input class="bg-transparent border-none focus:ring-0 text-sm w-full px-4 py-2 placeholder:text-on-surface-variant/50" id="footer-email" placeholder="your@email.com" type="email">
+<button class="bg-primary text-on-primary text-[10px] px-4 py-2 uppercase tracking-widest hover:bg-on-primary-fixed-variant transition-all" type="submit">
+                            SUBSCRIBE
+                        </button>
+</div>
+</form>
+</div>
+</div>
+<!-- Bottom Footer -->
+<div class="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-outline-variant/30 text-xs text-on-surface-variant font-label-caps">
+<p class="">Copyright © PARADISE SALON & SPA. All Rights Reserved.</p>
+<div class="flex gap-6 mt-4 md:mt-0">
+<a class="hover:text-primary transition-all" href="#">FACEBOOK</a>
+<a class="hover:text-primary transition-all" href="#">INSTAGRAM</a>
+<a class="hover:text-primary transition-all" href="#">TWITTER</a>
+<a class="hover:text-primary transition-all" href="#">LINKEDIN</a>
+</div>
+</div>
+</div>
+<div class="absolute -bottom-10 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl"></div>
+</footer>
+<script>
+        // Hero Background Carousel
+        const slides = document.querySelectorAll('.carousel-slide');
+        let currentSlide = 0;
+        
+        function nextSlide() {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+
+        // Automatic transition every 6 seconds for a slow, serene feel
+        setInterval(nextSlide, 6000);
+
+        // Custom Cursor Interaction
+        const cursor = document.getElementById('custom-cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+
+        document.addEventListener('mousedown', () => cursor.style.transform = 'translate(-50%, -50%) scale(0.8)');
+        document.addEventListener('mouseup', () => cursor.style.transform = 'translate(-50%, -50%) scale(1)');
+
+        // Scroll Intersection Observer for Reveal animations
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal-up').forEach(el => revealObserver.observe(el));
+        
+        // Initial trigger for hero content
+        setTimeout(() => {
+            document.getElementById('hero-content').classList.add('active');
+        }, 300);
+
+        // Scroll interaction for Nav Bar
+        const nav = document.getElementById('top-nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('header-scrolled');
+                nav.classList.remove('py-3');
+                nav.classList.add('py-1.5');
+                nav.querySelector('a').classList.remove('text-on-primary');
+                nav.querySelector('a').classList.add('text-primary');
+                const links = nav.querySelectorAll('.md\\:flex a');
+                links.forEach(link => {
+                   if(!link.classList.contains('border-primary')) {
+                       link.classList.remove('text-on-primary');
+                       link.classList.add('text-on-surface-variant');
+                   }
+                });
+            } else {
+                nav.classList.remove('header-scrolled');
+                nav.classList.remove('py-1.5');
+                nav.classList.add('py-3');
+                nav.querySelector('a').classList.remove('text-primary');
+                nav.querySelector('a').classList.add('text-on-primary');
+                const links = nav.querySelectorAll('.md\\:flex a');
+                links.forEach(link => {
+                   if(!link.classList.contains('border-primary')) {
+                       link.classList.remove('text-on-surface-variant');
+                       link.classList.add('text-on-primary');
+                   }
+                });
+            }
+        });
+        // Dispatch event initially to set correct state
+        window.dispatchEvent(new Event('scroll'));
+
+        // WebGL Shader Background Logic
+        const canvas = document.getElementById('shader-bg');
+        const gl = canvas.getContext('webgl');
+
+        if (gl) {
+            const vertexShaderSource = `
+                attribute vec2 position;
+                varying vec2 v_texCoord;
+                void main() {
+                    v_texCoord = position * 0.5 + 0.5;
+                    gl_Position = vec4(position, 0.0, 1.0);
+                }
+            `;
+
+            const fragmentShaderSource = `
+                precision highp float;
+                uniform float u_time;
+                uniform vec2 u_resolution;
+                varying vec2 v_texCoord;
+
+                void main() {
+                    vec2 uv = v_texCoord;
+                    float wave1 = sin(uv.x * 3.0 + u_time * 0.5) * 0.5 + 0.5;
+                    float wave2 = sin(uv.y * 2.0 - u_time * 0.3) * 0.5 + 0.5;
+                    vec3 color1 = vec3(0.98, 0.97, 0.97); 
+                    vec3 color2 = vec3(0.49, 0.85, 0.85); 
+                    float noise = smoothstep(0.3, 0.7, (wave1 + wave2) * 0.5);
+                    vec3 finalColor = mix(color1, mix(color1, color2, 0.1), noise);
+                    gl_FragColor = vec4(finalColor, 1.0);
+                }
+            `;
+
+            function createShader(gl, type, source) {
+                const shader = gl.createShader(type);
+                gl.shaderSource(shader, source);
+                gl.compileShader(shader);
+                return shader;
+            }
+
+            const program = gl.createProgram();
+            gl.attachShader(program, createShader(gl, gl.VERTEX_SHADER, vertexShaderSource));
+            gl.attachShader(program, createShader(gl, gl.FRAGMENT_SHADER, fragmentShaderSource));
+            gl.linkProgram(program);
+            gl.useProgram(program);
+
+            const positionBuffer = gl.createBuffer();
+            gl.bindBuffer(gl.ARRAY_BUFFER, positionBuffer);
+            gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+
+            const positionLocation = gl.getAttribLocation(program, 'position');
+            gl.enableVertexAttribArray(positionLocation);
+            gl.vertexAttribPointer(positionLocation, 2, gl.FLOAT, false, 0, 0);
+
+            const timeLocation = gl.getUniformLocation(program, 'u_time');
+            const resolutionLocation = gl.getUniformLocation(program, 'u_resolution');
+
+            function resizeCanvas() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+                gl.viewport(0, 0, canvas.width, canvas.height);
+            }
+            window.addEventListener('resize', resizeCanvas);
+            resizeCanvas();
+
+            function render(time) {
+                gl.uniform1f(timeLocation, time * 0.001);
+                gl.uniform2f(resolutionLocation, canvas.width, canvas.height);
+                gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+                requestAnimationFrame(render);
+            }
+            requestAnimationFrame(render);
+        }
+    </script>
+
+    <!-- Page Switcher Toggle JS -->
+    <script>
+        (function() {
+            const switcherBtn = document.getElementById('page-switcher-btn');
+            const switcherDropdown = document.getElementById('page-switcher-dropdown');
+            if (switcherBtn && switcherDropdown) {
+                switcherBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const isExpanded = switcherBtn.getAttribute('aria-expanded') === 'true';
+                    switcherBtn.setAttribute('aria-expanded', !isExpanded);
+                    switcherDropdown.classList.toggle('hidden');
+                });
+                document.addEventListener('click', () => {
+                    switcherBtn.setAttribute('aria-expanded', 'false');
+                    switcherDropdown.classList.add('hidden');
+                });
+            }
+        })();
+    </script>
+</body></html>
